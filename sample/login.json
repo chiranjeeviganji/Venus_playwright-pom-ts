@@ -1,0 +1,158 @@
+{
+
+  "account": {
+    "Accountname": "Venus Tech",
+    "contactperson": "Guna Sekhar",
+    "email": "guna@example.com"
+  },
+  "credentials": {
+    "username": "gunaputtu@forgebyte.ai"
+ ,
+    "password": "sekhar123"
+  },
+  "company": {
+    "accountGroup": "testt",
+    "cid": "C000009",
+    "email": "test@example.com", 
+    "companyName": "Test Company",
+    "notes": "Test notes",
+    "contactPerson": "John Doe",
+    "contactEmail": "john@example.com",
+    "billingPerson": "Jane Doe",
+    "phone1": "123-456-7890"
+  },
+ 
+ "asset" :{
+    "gen": "G356896",
+    "genName": "Alabama Power Co - Bankhead Dam (53.9 mw)",
+    "country": "United States",
+    "state": "Texas",
+    "capacity": "89.74",
+    "month": "May",
+    "year": "2026"
+  },
+ 
+  "auth": {
+    "authDocket": "A1234",
+    "authEffectiveDate": "02/01/2022",
+    "cancellationDocket": "2026-1-001",
+    "endDate":"09-02-2027",
+    "recordType": "New"
+  }
+   ,
+  "categoryStatus": {
+    "entity": "Category Status",
+    "category": "Category 1",
+    "region": "Northwest",
+    "effectiveDate": "05-09-2026",
+    "recordType": "New"
+  },
+   
+  "mitigations": {
+    "dropdown": "Mitigations",
+    "balancingAuthority": "AEC",
+    "mitigationNarrative": "test natur",
+    "effectiveDate": "10-11-2020",
+    "endDate": "10-11-2026",
+    "recordType": "New"
+  },
+  "selfLimitation":
+    {
+      "dropdown": "Self Limitations",
+      "region": "Central",
+      "balancingAuthority": "AEC",
+      "effectiveDate": "04-12-2020",
+      "endDate": "05-08-2026",
+      "recordType": "New"
+    },
+    "operatingReserves": {
+  "dropdown": "Operating Reserves",
+  "authority": "AEC",
+  "effectiveDate": "02-07-1998",
+  "endDate": "02-03-2027",
+  "recordType": "New"
+        },
+  "entityToEntity": {
+  "dropdown": "Entities to Entities",
+  "reportableType": "Company Identifier of the reportable entity",
+  "entityId": "3456789",
+  "docket": "r45679",
+  "utilityType": "Company Identifier of the reportable entity",
+  "utilityId": "245657656",
+  "startDate": "04-28-2020",
+  "endDate": "04-28-2026",
+  "recordType": "New"
+    },
+    "generatorAssets": {
+    "entity": "Entities to Generator Assets",
+    "assetType": "EIA",
+    "lookup": "3",
+    "plantCode": "50292",
+    "generatorId": "GEN6",
+    "unitCode": "G603",
+    "entityType": "Company Identifier of the Reportable Entity",
+    "entityId": "C777777",
+    "relationshipType": "Control",
+    "startDate": "04-03-2024",
+    "endDate": "08-03-2027"
+  },
+
+  "entityToPPA": {
+  "dropdown": "Entities to PPAs",
+  "entityType": "Company Identifier of the reportable entity",
+  "entityId": "1234",
+  "lastChangedDate": "02-01-2022",
+  "ppaAgreementId": "45678",
+  "counterPartyType": "Company Identifier of the reportable entity",
+  "counterPartyId": "d3456y7",
+  "ppaType": "Purchase",
+  "supplyType": "Generator Specific",
+  "genAssetType": "Asset ID",
+  "eiaLookup": "3",
+  "sinkBalancingAuthority": "AEC",
+  "ppaStartDate": "04-07-2000",
+  "fercAssetGeneratorCode": "3456",
+  "recordType": "New",
+  "amount": "300000"
+    },
+    "entityToVerticalAssets": {
+  "dropdown": "Entities to Vertical Assets",
+  "entityType": "Company Identifier of the reportable entity",
+  "entityId": "1234",
+  "verticalAssetType": "2-Intrastate Pipeline",
+  "balancingAuthority": "AEC",
+  "startDate": "02-03-2020",
+  "endDate": "05-05-2027",
+  "recordType": "New"
+},
+"ipssStudy": {
+  "dropdown": "Indicative PSS",
+  "studyType": "New",
+  "studyEndYear": "2025",
+  "balancingAuthority": "AEC",
+  "scenarioType": "Base Case"
+},
+"indicativeMSS": {
+  "dropdown": "Indicative MSS",
+  "studyType": "New",
+  "studyReferenceID": "a123",
+  "studyEndYear": "2026",
+  "balancingAuthority": "AEC",
+  "scenarioType": "Sensitivity Analysis",
+  "seasons":"Winter"
+},
+"myProfile": {
+    "firstname": "Guna",
+    "lastname": "Sekhar",
+    "mobilephone": "9876543210",
+    "workphone": "040123456"
+  }
+
+}
+ 
+ 
+ 
+ 
+ 
+ 
+ 

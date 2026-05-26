@@ -1,0 +1,238 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e3]:
+  - navigation [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]: PU
+      - generic [ref=e8]:
+        - generic [ref=e9]: puttu multinational
+        - generic [ref=e10]: Company ID - C100090
+        - generic [ref=e11]:
+          - text: Welcome
+          - strong [ref=e12]: Guna Guna
+    - list [ref=e15]:
+      - listitem [ref=e16]:
+        - link "Account" [ref=e17] [cursor=pointer]:
+          - /url: /account
+      - listitem [ref=e18]:
+        - link "Company" [ref=e19] [cursor=pointer]:
+          - /url: /company
+      - listitem [ref=e20]:
+        - link "Assets" [ref=e21] [cursor=pointer]:
+          - /url: /assets
+      - listitem [ref=e22]:
+        - generic [ref=e23]: Screens
+      - listitem [ref=e25]:
+        - link "Filings" [ref=e26] [cursor=pointer]:
+          - /url: /filings
+      - listitem [ref=e27]:
+        - link "My Profile" [ref=e28] [cursor=pointer]:
+          - /url: /profile
+    - button "Logout" [ref=e29] [cursor=pointer]: Logout
+  - main [ref=e32]:
+    - generic [ref=e34]:
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - heading "Entities to Entities" [level=1] [ref=e38]
+          - paragraph [ref=e39]: Manage relationships between entities for the selected company
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - img [ref=e43]
+            - generic [ref=e47]: Drag & Drop
+            - button "Browse Files" [ref=e48] [cursor=pointer]
+          - generic [ref=e49]: i
+        - generic [ref=e50]:
+          - generic [ref=e51]:
+            - button "Test >> FERC" [ref=e52] [cursor=pointer]
+            - button "File >> FERC" [ref=e53] [cursor=pointer]
+          - generic [ref=e54]:
+            - img [ref=e56] [cursor=pointer]
+            - img [ref=e60] [cursor=pointer]
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - generic [ref=e66]:
+            - generic [ref=e67]: "Legend:"
+            - generic [ref=e68]:
+              - img [ref=e69]
+              - text: Copy
+            - generic [ref=e71]:
+              - img [ref=e72]
+              - text: Edit
+            - generic [ref=e75]:
+              - img [ref=e76]
+              - text: Delete
+          - generic [ref=e78]:
+            - generic [ref=e79]:
+              - img [ref=e80]
+              - textbox "Global Search..." [ref=e83]
+            - button "Copy Data (All Screens)" [ref=e84] [cursor=pointer]
+            - button "Import/Update Data from FERC" [ref=e85] [cursor=pointer]
+            - button "Import only Entities to Entities" [ref=e86] [cursor=pointer]
+            - button "+ Add" [active] [ref=e87] [cursor=pointer]
+        - table [ref=e89]:
+          - rowgroup [ref=e90]:
+            - row "All SL No FERC Id Entity Type Reportable Entity ID Blanket Auth Docket# Utility ID Type Utility ID Start Date End Date Record Type Actions" [ref=e91]:
+              - columnheader "All" [ref=e92]:
+                - generic [ref=e93] [cursor=pointer]:
+                  - checkbox "All" [checked]
+                  - generic [ref=e95]: All
+              - columnheader "SL No" [ref=e96]
+              - columnheader "FERC Id" [ref=e97]:
+                - generic [ref=e98]:
+                  - generic [ref=e99]: FERC Id
+                  - button [ref=e100] [cursor=pointer]:
+                    - img [ref=e101]
+              - columnheader "Entity Type" [ref=e103]:
+                - generic [ref=e104]:
+                  - generic [ref=e105]: Entity Type
+                  - button [ref=e106] [cursor=pointer]:
+                    - img [ref=e107]
+              - columnheader "Reportable Entity ID" [ref=e109]:
+                - generic [ref=e110]:
+                  - generic [ref=e111]: Reportable Entity ID
+                  - button [ref=e112] [cursor=pointer]:
+                    - img [ref=e113]
+              - columnheader "Blanket Auth Docket#" [ref=e115]:
+                - generic [ref=e116]:
+                  - generic [ref=e117]: Blanket Auth Docket#
+                  - button [ref=e118] [cursor=pointer]:
+                    - img [ref=e119]
+              - columnheader "Utility ID Type" [ref=e121]:
+                - generic [ref=e122]:
+                  - generic [ref=e123]: Utility ID Type
+                  - button [ref=e124] [cursor=pointer]:
+                    - img [ref=e125]
+              - columnheader "Utility ID" [ref=e127]:
+                - generic [ref=e128]:
+                  - generic [ref=e129]: Utility ID
+                  - button [ref=e130] [cursor=pointer]:
+                    - img [ref=e131]
+              - columnheader "Start Date" [ref=e133]:
+                - generic [ref=e134]:
+                  - generic [ref=e135]: Start Date
+                  - button [ref=e136] [cursor=pointer]:
+                    - img [ref=e137]
+              - columnheader "End Date" [ref=e139]:
+                - generic [ref=e140]:
+                  - generic [ref=e141]: End Date
+                  - button [ref=e142] [cursor=pointer]:
+                    - img [ref=e143]
+              - columnheader "Record Type" [ref=e145]:
+                - generic [ref=e146]:
+                  - generic [ref=e147]: Record Type
+                  - button [ref=e148] [cursor=pointer]:
+                    - img [ref=e149]
+              - columnheader "Actions" [ref=e151]
+          - rowgroup [ref=e152]:
+            - row "1 LEI 3456789 r45679 CID 245657656 02/03/2000 03/05/2026 New Copy Edit Delete" [ref=e153]:
+              - cell [ref=e154]:
+                - generic [ref=e155] [cursor=pointer]:
+                  - checkbox [checked]
+              - cell "1" [ref=e157]
+              - cell [ref=e158]
+              - cell "LEI" [ref=e159]
+              - cell "3456789" [ref=e160]
+              - cell "r45679" [ref=e161]
+              - cell "CID" [ref=e162]
+              - cell "245657656" [ref=e163]
+              - cell "02/03/2000" [ref=e164]
+              - cell "03/05/2026" [ref=e165]
+              - cell "New" [ref=e166]
+              - cell "Copy Edit Delete" [ref=e167]:
+                - generic [ref=e168]:
+                  - button "Copy" [ref=e169] [cursor=pointer]:
+                    - img [ref=e170]
+                  - button "Edit" [ref=e172] [cursor=pointer]:
+                    - img [ref=e173]
+                  - button "Delete" [ref=e176] [cursor=pointer]:
+                    - img [ref=e177]
+            - row "2 GID 1234567890 234567890 LEI 456789 04/21/2026 05/06/2026 New Copy Edit Delete" [ref=e179]:
+              - cell [ref=e180]:
+                - generic [ref=e181] [cursor=pointer]:
+                  - checkbox [checked]
+              - cell "2" [ref=e183]
+              - cell [ref=e184]
+              - cell "GID" [ref=e185]
+              - cell "1234567890" [ref=e186]
+              - cell "234567890" [ref=e187]
+              - cell "LEI" [ref=e188]
+              - cell "456789" [ref=e189]
+              - cell "04/21/2026" [ref=e190]
+              - cell "05/06/2026" [ref=e191]
+              - cell "New" [ref=e192]
+              - cell "Copy Edit Delete" [ref=e193]:
+                - generic [ref=e194]:
+                  - button "Copy" [ref=e195] [cursor=pointer]:
+                    - img [ref=e196]
+                  - button "Edit" [ref=e198] [cursor=pointer]:
+                    - img [ref=e199]
+                  - button "Delete" [ref=e202] [cursor=pointer]:
+                    - img [ref=e203]
+      - generic [ref=e206]:
+        - generic [ref=e207]:
+          - generic [ref=e208]:
+            - text: MBRDB >> Add Relationship
+            - heading "Entities to Entities Add" [level=2] [ref=e209]
+          - button [ref=e210] [cursor=pointer]:
+            - img [ref=e211]
+        - generic [ref=e214]:
+          - generic [ref=e215]:
+            - generic [ref=e216]:
+              - generic [ref=e217]: "Reportable Entity Type: *"
+              - combobox [ref=e218]:
+                - option "--Select--" [selected]
+                - 'option "Company Identifier (Format: C123456)"'
+                - option "Legal Entity Identifier (Limit to 20 characters)"
+                - 'option "FERC Generated ID (Format: GID1234567)"'
+            - generic [ref=e219]:
+              - generic [ref=e220]: "Reportable Entity ID: *"
+              - textbox "Enter entity ID" [ref=e221]
+          - generic [ref=e222]:
+            - generic [ref=e223]:
+              - generic [ref=e224]: "Utility Id:"
+              - textbox "Enter utility ID" [ref=e225]
+            - generic [ref=e226]:
+              - generic [ref=e227]: "Utility Id Type:"
+              - combobox [ref=e228]:
+                - option "--Select--" [selected]
+                - 'option "Company Identifier (Format: C123456)"'
+                - option "Legal Entity Identifier (Limit to 20 characters)"
+                - 'option "FERC Generated ID (Format: GID1234567)"'
+          - generic [ref=e229]:
+            - generic [ref=e230]:
+              - generic [ref=e231]: "Relationship Start Date: *"
+              - generic [ref=e232]:
+                - textbox "mm/dd/yyyy" [ref=e233]
+                - textbox
+                - button "Open calendar" [ref=e234] [cursor=pointer]:
+                  - img [ref=e235]
+            - generic [ref=e237]:
+              - generic [ref=e238]: "Relationship End Date:"
+              - generic [ref=e239]:
+                - textbox "mm/dd/yyyy" [ref=e240]
+                - textbox
+                - button "Open calendar" [ref=e241] [cursor=pointer]:
+                  - img [ref=e242]
+          - generic [ref=e244]:
+            - generic [ref=e245]:
+              - generic [ref=e246]: "Blanket Auth Docket#:"
+              - textbox "Enter docket number" [ref=e247]
+            - generic [ref=e248]:
+              - generic [ref=e249]: "Record Type: *"
+              - combobox [ref=e250]:
+                - option "--Select--" [selected]
+                - option "New"
+                - option "Update"
+                - option "Deactivate"
+        - generic [ref=e251]:
+          - button "Add" [ref=e252] [cursor=pointer]
+          - button "Reset" [ref=e253] [cursor=pointer]
+          - button "Cancel" [ref=e254] [cursor=pointer]
+  - contentinfo [ref=e255]:
+    - paragraph [ref=e256]:
+      - text: Copyright © 2026 Venus Tech Inc. All rights reserved. |
+      - link "Privacy Policy" [ref=e257] [cursor=pointer]:
+        - /url: "#"
+  - button "?" [ref=e258] [cursor=pointer]
+```

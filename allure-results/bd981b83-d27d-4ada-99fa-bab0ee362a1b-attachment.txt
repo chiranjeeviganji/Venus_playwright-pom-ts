@@ -1,0 +1,13 @@
+FAIL OperatingReservesPage_finalADD: TypeError: this.clickAndValidateHidden is not a function
+    at fn (C:\Users\Admin\Desktop\Venus_playwright-pom-ts\src\pages\OperatingReservesPage.ts:79:24)
+    at OperatingReservesPage.logAction (C:\Users\Admin\Desktop\Venus_playwright-pom-ts\src\pages\BasePage.ts:293:14)
+    at OperatingReservesPage.finalADD (C:\Users\Admin\Desktop\Venus_playwright-pom-ts\src\pages\OperatingReservesPage.ts:78:20)
+    at C:\Users\Admin\Desktop\Venus_playwright-pom-ts\src\tests\e2e\login.spec.ts:105:33
+    at C:\Users\Admin\Desktop\Venus_playwright-pom-ts\node_modules\playwright\lib\worker\workerMain.js:323:9
+    at C:\Users\Admin\Desktop\Venus_playwright-pom-ts\node_modules\playwright\lib\worker\testInfo.js:320:11
+    at TimeoutManager.withRunnable (C:\Users\Admin\Desktop\Venus_playwright-pom-ts\node_modules\playwright\lib\worker\timeoutManager.js:67:14)
+    at TestInfoImpl._runWithTimeout (C:\Users\Admin\Desktop\Venus_playwright-pom-ts\node_modules\playwright\lib\worker\testInfo.js:318:7)
+    at C:\Users\Admin\Desktop\Venus_playwright-pom-ts\node_modules\playwright\lib\worker\workerMain.js:321:7
+    at WorkerMain._runTest (C:\Users\Admin\Desktop\Venus_playwright-pom-ts\node_modules\playwright\lib\worker\workerMain.js:296:5)
+    at WorkerMain.runTestGroup (C:\Users\Admin\Desktop\Venus_playwright-pom-ts\node_modules\playwright\lib\worker\workerMain.js:196:11)
+    at process.<anonymous> (C:\Users\Admin\Desktop\Venus_playwright-pom-ts\node_modules\playwright\lib\common\process.js:72:22)

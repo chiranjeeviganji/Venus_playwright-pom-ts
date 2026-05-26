@@ -1,0 +1,38 @@
+{
+  "name": "playwright-pom-ts",
+  "version": "1.0.0",
+  "description": "A Playwright automation framework using TypeScript with Page Object Model structure and Allure reporting.",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:dev": "ENV=dev playwright test",
+    "test:uat": "ENV=uat playwright test",
+    "test:staging": "ENV=staging playwright test",
+    "report": "allure generate --clean && allure open"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^25.6.0",
+    "allure-commandline": "^2.41.0",
+    "allure-playwright": "^3.9.0",
+    "monocart-reporter": "^2.11.2",
+    "prettier": "^3.8.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^4.9.5",
+    "winston": "^3.13.0"
+  },
+  "dependencies": {
+    "playwright": "^1.58.2"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "testing",
+    "page-object-model",
+    "allure"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "type": "commonjs"
+}
